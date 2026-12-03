@@ -2,22 +2,22 @@
 class Mgit < Formula
   desc "Switch between many git identities: ssh keys, signing keys, user.name/email, gh"
   homepage "https://github.com/thanksduck/mgit"
-  version "0.1.1"
+  version "0.2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/thanksduck/mgit/releases/download/v0.1.1/mgit-darwin-arm64.tar.gz"
-    sha256 "9fe8b88b51eef574caafba7ea168034cd86dd0f168b88a462a96a56babeac727"
+    url "https://github.com/thanksduck/mgit/releases/download/v0.2.0/mgit-darwin-arm64.tar.gz"
+    sha256 "be3bedc7b81a44b958944a730b2e542b4e0757a3a563a42b7e64f4faee10df89"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thanksduck/mgit/releases/download/v0.1.1/mgit-linux-arm64.tar.gz"
-      sha256 "6a16daff6d33fa0f06f258ac37302403b77814c475a76d935ea320fd6cba06a2"
+      url "https://github.com/thanksduck/mgit/releases/download/v0.2.0/mgit-linux-arm64.tar.gz"
+      sha256 "66a156c75d2e8380c73f2b8cc68fd987edf32060293e0f75c94499bedab7fe9f"
     end
     on_intel do
-      url "https://github.com/thanksduck/mgit/releases/download/v0.1.1/mgit-linux-x64.tar.gz"
-      sha256 "0ef32a83ee6ca88f15cffab85953a99965f685f20ec5e27dc4612a8e10e0a557"
+      url "https://github.com/thanksduck/mgit/releases/download/v0.2.0/mgit-linux-x64.tar.gz"
+      sha256 "ca1eeea6a775cd7dc1b4aacbba706f915fc43625bada4c927cf69efa70fe9ec1"
     end
   end
 
